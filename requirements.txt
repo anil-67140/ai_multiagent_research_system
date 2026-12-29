@@ -1,0 +1,9 @@
+langchain
+langchain-google-genai
+langchain-core
+ddgs
+requests
+beautifulsoup4
+python-dotenv
+rich
+streamlit
