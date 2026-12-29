@@ -558,12 +558,12 @@ if r:
     if "search" in r:
         with st.expander("🔍 Search Results (raw)", expanded=False):
             st.markdown(f'<div class="result-panel"><div class="result-panel-title">Search Agent Output</div>'
-                        f'<div class="result-content">{r["search"]}</div></div>', unsafe_allow_html=True)
+                        f'<div class="result-content">{html.escape(r["search"])}</div></div>', unsafe_allow_html=True)
 
     if "reader" in r:
         with st.expander("📄 Scraped Content (raw)", expanded=False):
             st.markdown(f'<div class="result-panel"><div class="result-panel-title">Reader Agent Output</div>'
-                        f'<div class="result-content">{r["reader"]}</div></div>', unsafe_allow_html=True)
+                        f'<div class="result-content">{html.escape(r["reader"])}</div></div>', unsafe_allow_html=True)
 
     # Final report
     if "writer" in r:

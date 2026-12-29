@@ -15,7 +15,7 @@ load_dotenv()
 # Using flash-lite instead of flash: same free-tier no-cost access, but a
 # much higher daily request quota — important since this pipeline makes
 # several model calls per run (search agent, reader agent, writer, critic).
-llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash-lite", temperature=0)
+llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite", temperature=0)
 
 # 1st agent - searches the web
 SEARCH_AGENT_INSTRUCTIONS = """You are a research assistant that searches the web.
